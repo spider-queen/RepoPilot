@@ -1,0 +1,12 @@
+id: fix_off_by_one
+prompt: Fix the function so it returns the last item in the list.
+files:
+  app.py: |
+    def last_item(items):
+        return items[len(items)]
+  test_app.py: |
+    from app import last_item
+
+    def test_last_item():
+        assert last_item([1, 2, 3]) == 3
+test_command: python -m pytest -q

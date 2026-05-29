@@ -1,0 +1,13 @@
+id: fix_path_join
+prompt: Fix build_path so it joins paths correctly on the current operating system.
+files:
+  paths.py: |
+    def build_path(root, name):
+        return root + "/" + name
+  test_paths.py: |
+    import os
+    from paths import build_path
+
+    def test_build_path():
+        assert build_path("a", "b") == os.path.join("a", "b")
+test_command: python -m pytest -q

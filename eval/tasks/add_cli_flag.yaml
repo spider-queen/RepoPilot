@@ -1,0 +1,10 @@
+id: add_cli_flag
+prompt: Add a --name CLI flag so running python greet.py --name Ada prints Hello, Ada.
+files:
+  greet.py: |
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    args = parser.parse_args()
+    print("Hello, world")
+test_command: python greet.py --name Ada

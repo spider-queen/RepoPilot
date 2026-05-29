@@ -1,0 +1,11 @@
+id: fix_import
+prompt: Fix the broken import so the script prints ok.
+files:
+  main.py: |
+    from utils import halper
+
+    print(halper())
+  utils.py: |
+    def helper():
+        return "ok"
+test_command: python main.py

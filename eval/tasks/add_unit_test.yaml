@@ -1,0 +1,8 @@
+id: add_unit_test
+prompt: Add tests for is_even and keep the implementation unchanged.
+files:
+  numbers.py: |
+    def is_even(value):
+        return value % 2 == 0
+  test_numbers.py: |
+test_command: python -m pytest -q
